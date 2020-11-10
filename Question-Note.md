@@ -1,4 +1,4 @@
-https://github.com/Tuesday-Lab/ddd/issues/9
+🔎 [#9 회원가입 → jwt 토큰발급](https://github.com/Tuesday-Lab/ddd/issues/9)
 
 - [ ] urls 수정: 어디서부터 꼬인지 몰라서 일단 동작하는대로 변경해둠 `ba8783`
 - [x] 매니저..가 있어서 레포를 따로 만들필요가 있나 싶긴한데 서비스에서 `Model.objects.` 사용해서 쓰는게 괜찮은지 고민 `63a839`
